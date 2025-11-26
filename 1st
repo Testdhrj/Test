@@ -1,0 +1,11 @@
+package main
+
+import (
+	"github.com/imroc/req/v3"
+)
+
+func main() {
+	client := req.DevMode()
+	client.ImpersonateChrome()
+	client.R().MustGet("http://besteveralbums.com/")
+}
